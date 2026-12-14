@@ -1,0 +1,457 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | GRAND MART</title>
+
+    <link rel="stylesheet" href="CSS/style.css">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <!-- AOS CSS -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+    <style>
+        .contact-container {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 30px;
+            padding: 20px 5%;
+        }
+
+        .contact-info, .contact-form {
+            background: #fff;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+        }
+
+        .contact-info h2, .contact-form h2 {
+            margin-bottom: 20px;
+        }
+
+        .contact-info .info-box {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            margin: 25px 0;
+        }
+
+        .contact-info .info-box i {
+            font-size: 25px;
+            color: #248b45;
+        }
+
+        .contact-form input,
+        .contact-form textarea {
+            width: 100%;
+            padding: 13px;
+            margin: 10px 0;
+            border: 1px solid #ddd;
+            border-radius: 6px;
+            font-size: 15px;
+        }
+
+        .contact-form textarea {
+            height: 140px;
+            resize: vertical;
+        }
+
+        .contact-form button {
+            border: none;
+            cursor: pointer;
+        }
+
+        .map-container {
+            width: 100%;
+            height: 350px;
+            padding: 0 5%;
+        }
+
+        .map-container iframe {
+            width: 100%;
+            height: 100%;
+            border: 0;
+            border-radius: 12px;
+        }
+
+        .branch-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 20px;
+            padding: 20px 5%;
+        }
+
+        .branch-card {
+            background: white;
+            padding: 25px;
+            text-align: center;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+        }
+
+        .branch-card i {
+            font-size: 35px;
+            color: #248b45;
+            margin-bottom: 15px;
+        }
+
+        .faq-container {
+            max-width: 900px;
+            margin: auto;
+            padding: 10px 5%;
+        }
+
+        .faq-container details {
+            background: white;
+            padding: 18px;
+            margin: 12px 0;
+            border-radius: 8px;
+            box-shadow: 0 3px 10px rgba(0,0,0,0.06);
+        }
+
+        .faq-container summary {
+            cursor: pointer;
+            font-weight: bold;
+        }
+
+        .faq-container p {
+            margin-top: 12px;
+            line-height: 1.7;
+        }
+
+        @media(max-width: 768px) {
+            .contact-container {
+                grid-template-columns: 1fr;
+            }
+
+            .map-container {
+                height: 280px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<!-- TOP BAR -->
+<div class="top-bar">
+    <p>Welcome to GRAND MART – We Are Happy to Help You!</p>
+</div>
+
+<!-- NAVBAR -->
+<header>
+    <div class="logo">
+        <i class="fa-solid fa-store"></i> GRAND MART
+    </div>
+
+    <input type="checkbox" id="menu-toggle">
+    <label for="menu-toggle" class="menu-icon">
+        <i class="fa-solid fa-bars"></i>
+    </label>
+
+    <nav class="navbar">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="shop.html">Shop</a>
+
+        <div class="dropdown">
+            <a href="#">Categories <i class="fa-solid fa-chevron-down"></i></a>
+            <div class="dropdown-content">
+                <a href="grocery.html">Grocery</a>
+            
+                <a href="electronics.html">Electronics</a>
+            </div>
+        </div>
+
+        <a href="offers.html">Offers</a>
+        <a href="contact.html">Contact</a>
+        <a href="login.html">Login</a>
+        <a href="signup.html">Sign Up</a>
+    </nav>
+</header>
+
+<!-- HERO BANNER -->
+<section class="page-banner" data-aos="fade-up">
+    <h1>Contact Us</h1>
+    <p>We Would Love to Hear From You</p>
+    <a href="#contact" class="btn">Get In Touch</a>
+</section>
+
+<!-- CONTACT INTRO -->
+<section class="section" data-aos="fade-up">
+    <h2 class="section-title">Let's Connect With Us</h2>
+
+    <div class="content-box">
+        <p>
+            Have questions about our products, offers or services?
+            Contact our GRAND MART team. We are happy to assist you
+            and help make your shopping experience better.
+        </p>
+    </div>
+</section>
+
+<!-- CONTACT DETAILS AND FORM -->
+<section class="section" id="contact">
+
+    <h2 class="section-title" data-aos="fade-up">
+        Get In Touch
+    </h2>
+
+    <div class="contact-container">
+
+        <!-- CONTACT INFO -->
+        <div class="contact-info" data-aos="fade-right">
+
+            <h2>Contact Information</h2>
+
+            <p>Reach out to us using the details below.</p>
+
+            <div class="info-box">
+                <i class="fa-solid fa-location-dot"></i>
+                <div>
+                    <h3>Our Location</h3>
+                    <p>Grand Mart, Bengaluru, India</p>
+                </div>
+            </div>
+
+            <div class="info-box">
+                <i class="fa-solid fa-phone"></i>
+                <div>
+                    <h3>Phone Number</h3>
+                    <p>+91 8220248338</p>
+                </div>
+            </div>
+
+            <div class="info-box">
+                <i class="fa-solid fa-envelope"></i>
+                <div>
+                    <h3>Email Address</h3>
+                    <p>grandmart@gmail.com</p>
+                </div>
+            </div>
+
+            <div class="info-box">
+                <i class="fa-solid fa-clock"></i>
+                <div>
+                    <h3>Working Hours</h3>
+                    <p>Monday - Sunday</p>
+                    <p>9:00 AM - 9:00 PM</p>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- CONTACT FORM -->
+        <div class="contact-form" data-aos="fade-left">
+
+            <h2>Send Us a Message</h2>
+
+            <form action="#" method="post">
+
+                <input type="text"
+                name="name"
+                placeholder="Your Name"
+                required>
+
+                <input type="email"
+                name="email"
+                placeholder="Your Email"
+                required>
+
+                <input type="tel"
+                name="phone"
+                placeholder="Your Phone Number"
+                required>
+
+                <input type="text"
+                name="subject"
+                placeholder="Subject"
+                required>
+
+                <textarea name="message"
+                placeholder="Write Your Message"
+                required></textarea>
+
+                <button type="submit" class="btn">
+                    Send Message
+                </button>
+
+            </form>
+
+        </div>
+
+    </div>
+</section>
+
+<!-- GOOGLE MAP -->
+<section class="section">
+    <h2 class="section-title" data-aos="fade-up">
+        Find Our Location
+    </h2>
+
+    <div class="map-container" data-aos="zoom-in">
+        <iframe
+            src="https://www.google.com/maps?q=Bengaluru%2C%20India&output=embed"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            allowfullscreen>
+        </iframe>
+    </div>
+</section>
+
+<!-- BRANCHES -->
+<section class="section">
+
+    <h2 class="section-title" data-aos="fade-up">
+        Our Branches
+    </h2>
+
+    <div class="branch-container">
+
+        <div class="branch-card" data-aos="fade-up">
+            <i class="fa-solid fa-building"></i>
+            <h3>Bengaluru Branch</h3>
+            <p>Bengaluru, Karnataka</p>
+            <p>+91 8220248338</p>
+        </div>
+
+        <div class="branch-card" data-aos="fade-up">
+            <i class="fa-solid fa-shop"></i>
+            <h3>Chennai Branch</h3>
+            <p>Chennai, Tamil Nadu</p>
+            <p>+91 9875348692</p>
+        </div>
+
+        <div class="branch-card" data-aos="fade-up">
+            <i class="fa-solid fa-store"></i>
+            <h3>Coimbatore Branch</h3>
+            <p>Coimbatore, Tamil Nadu</p>
+            <p>+91 9442053367</p>
+        </div>
+
+    </div>
+</section>
+
+<!-- FAQ -->
+<section class="section">
+
+    <h2 class="section-title" data-aos="fade-up">
+        Frequently Asked Questions
+    </h2>
+
+    <div class="faq-container" data-aos="fade-up">
+
+        <details>
+            <summary>What products are available at GRAND MART?</summary>
+            <p>
+                We feature grocery, fashion, electronics and
+                everyday shopping collections.
+            </p>
+        </details>
+
+        <details>
+            <summary>How can I contact customer support?</summary>
+            <p>
+                You can contact us by phone, email or through
+                the contact form on this page.
+            </p>
+        </details>
+
+        <details>
+            <summary>Where can I find the latest offers?</summary>
+            <p>
+                Visit our Offers page to explore available
+                promotional collections.
+            </p>
+        </details>
+
+        <details>
+            <summary>What are your store working hours?</summary>
+            <p>
+                Our sample store hours are 9:00 AM to 9:00 PM.
+            </p>
+        </details>
+
+        <details>
+            <summary>How can I enquire about a product?</summary>
+            <p>
+                Visit the product category and use the
+                Enquire Now link to contact our team.
+            </p>
+        </details>
+
+    </div>
+</section>
+
+<!-- CUSTOMER SUPPORT -->
+<section class="newsletter" data-aos="zoom-in">
+    <h2>Need More Help?</h2>
+    <p>Our customer support team is ready to assist you.</p>
+    <a href="mailto:grandmart@gmail.com" class="btn">
+        <i class="fa-solid fa-envelope"></i> Email Us
+    </a>
+</section>
+<br>
+<!-- FOOTER -->
+<footer>
+    <div class="footer-container">
+
+        <div class="footer-box">
+            <h2><i class="fa-solid fa-store"></i> GRAND MART</h2>
+            <p>Your one-stop destination for shopping.</p>
+
+            <div class="social-icons">
+                <a href="#"><i class="fa-brands fa-facebook"></i></a>
+                <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                <a href="#"><i class="fa-brands fa-youtube"></i></a>
+            </div>
+        </div>
+
+        <div class="footer-box">
+            <h3>Quick Links</h3>
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="shop.html">Shop</a>
+            <a href="contact.html">Contact</a>
+        </div>
+
+        <div class="footer-box">
+            <h3>Categories</h3>
+            <a href="grocery.html">Grocery</a>
+            <a href="fashion.html">Fashion</a>
+            <a href="electronics.html">Electronics</a>
+            <a href="offers.html">Offers</a>
+        </div>
+
+        <div class="footer-box">
+            <h3>Contact Us</h3>
+            <p><i class="fa-solid fa-location-dot"></i> India</p>
+            <p><i class="fa-solid fa-phone"></i> +91 8220248338</p>
+            <p><i class="fa-solid fa-envelope"></i> grandmart@gmail.com</p>
+        </div>
+
+    </div>
+
+    <div class="copyright">
+        <p>@ 2026 GRAND MART. All Rights Reserved.</p>
+    </div>
+</footer>
+
+<!-- AOS JS -->
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+<script>
+    AOS.init({
+        duration: 1000,
+        once: true
+    });
+</script>
+
+</body>
+</html>
